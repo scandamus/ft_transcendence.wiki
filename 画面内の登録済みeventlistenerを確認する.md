@@ -39,7 +39,7 @@ console.log(listeners);
 ```
 <img width="638" alt="" src="https://github.com/scandamus/ft_transcendence/assets/24986912/b4533700-e401-4e0a-b236-2af79af1a661">
 
-removeEventListerする際に、addされていたイベントと同じ数のremoveが走るかカウントはしているが
-実際にremoveされたか確認することができない（返り値などで成功/失敗を確認する手段がない）ので
-devToolで確認するしかないらしい。
+removeEventListerする際に、addされていたイベントと同じ数のremoveが走るかカウントはしているが  
+実際にremoveされたか確認することができない（返り値などで成功/失敗を確認する手段がない）ので  
+devToolで確認するしかないらしい。  
 「要素」タブの「イベントリスナー」から確認するには該当要素をgrabしていくことになるらしく、あまり現実的ではない
